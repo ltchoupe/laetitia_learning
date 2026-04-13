@@ -1,0 +1,7 @@
+
+METIER: audit actuariel
+
+READ/WRITE files into several formats (csv, xls, .doc, pdf)
+TRANSFORM data with analysis tools like pandas, polars or numpy
+PRESENT transformed data into different formats
+GENERATE based on random sampling, trajectories on several metrics like 
